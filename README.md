@@ -16,7 +16,7 @@ Install [X / Twitter Feature Flags](https://chromewebstore.google.com/detail/x-t
 3. Press the Save Changes button at the bottom of the overlay
 4. Refresh
 
-> Thank you to [@ja-som](https://github.com/ja-som) for the solution (#2).
+> Thank you to [@ja-som](https://github.com/ja-som) for the solution ([#2](https://github.com/pawgchamp/twitter-unblur/issues/2)).
    
 ## Method two (possibly outdated)
 Only use this if method one doesn't work for you.
