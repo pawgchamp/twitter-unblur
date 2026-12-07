@@ -5,15 +5,28 @@ Instructions for how to remove the "Warning: sensitive content" warnings on X / 
 1. Desktop version of X / Twitter
 2. Chrome or Chromium (Edge, Opera/GX, Brave, Vivaldi, etc.) browser, _not_ Firefox
 3. Recommend [uBlock Origin](https://github.com/gorhill/uBlock)
+
+## Installation instructions
+Install [X / Twitter Feature Flags](https://chromewebstore.google.com/detail/x-twitter-feature-flags/phioeneleonlckednejcmajbkmhhiepm), should work like this even if you're not using Chrome in particular. (Firefox support doesn't seem to be a thing - sorry).
+
+## Method one 
+1. Open Twitter, press "Features"
+2. Using the search box at the top, find and **un-check** the following:
+    - `rweb_mvr_blurred_media_interstitial_enabled`
+3. Press the Save Changes button at the bottom of the overlay
+4. Refresh
+
+> Thank you to [@ja-som](https://github.com/ja-som) for the solution (#2).
    
-## How to
-1. Install [X / Twitter Feature Flags](https://chromewebstore.google.com/detail/x-twitter-feature-flags/phioeneleonlckednejcmajbkmhhiepm), should work like this even if you're not using Chrome in particular
-2. Open Twitter, press "Features" (below "Profile" and above "More") in the left menu
-3. Using the search box at the top, find the following and **un-check** the boxes to disable:
+## Method two (possibly outdated)
+Only use this if method one doesn't work for you.
+
+1. Open Twitter, press "Features" (below "Profile" and above "More") in the left menu
+2. Using the search box at the top, find the following and **un-check** the boxes to disable:
     - `media_visibility_treatments_blurred_media_interstitial_enabled`
     - `sensitive_tweet_warnings_enabled`
-4. Press the Save Changes button at the bottom of the overlay
-5. Refresh
+3. Press the Save Changes button at the bottom of the overlay
+4. Refresh
 
 This fixed it for my timeline, replies, and related tweets. To fix the Media tab being blurred too:
 
